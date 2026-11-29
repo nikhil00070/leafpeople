@@ -5920,7 +5920,7 @@
     "date": "2026-11-29",
     "phase": "showcase",
     "branch": "rarity-value",
-    "status": "draft",
+    "status": "posted",
     "title": "The First Rare Plant I Sold, and What It Taught Me About Pricing",
     "image": "/images/source/stock/the-first-plant-i-sold-hero.jpg",
     "caption": "A single rooted cutting of a velvet philodendron, a kitchen scale, and the slow education of a hobbyist learning what scarcity is actually worth.\n\nThe economics, in full \u2014 link in bio.",
@@ -5945,7 +5945,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d150.jpg"
+    "img_ready": "/images/ig_ready/d150.jpg",
+    "posted_at": "2026-11-29",
+    "ig_media_id": "18129471121945853"
   },
   {
     "id": "d151",
