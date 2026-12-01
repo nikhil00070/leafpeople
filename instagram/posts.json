@@ -5988,7 +5988,7 @@
     "date": "2026-12-01",
     "phase": "showcase",
     "branch": "collector-culture",
-    "status": "draft",
+    "status": "posted",
     "title": "The Plant That Taught Me the Most \u2014 And Nearly Died Teaching Me",
     "image": "/images/source/stock/the-plant-that-taught-me-most-hero.jpg",
     "caption": "A young Philodendron gigas arrived in perfect condition. Six weeks later it was a stem, one leaf, and a lesson I had refused to learn any other way.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6013,7 +6013,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d152.jpg"
+    "img_ready": "/images/ig_ready/d152.jpg",
+    "posted_at": "2026-12-01",
+    "ig_media_id": "18167019211451363"
   },
   {
     "id": "d153",
