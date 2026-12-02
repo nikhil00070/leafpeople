@@ -6023,7 +6023,7 @@
     "date": "2026-12-02",
     "phase": "concept",
     "branch": "app-learn",
-    "status": "draft",
+    "status": "posted",
     "title": "The Bloom That Waits for You",
     "image": "/images/source/stock/pollinating-aroids-at-home-hero.jpg",
     "caption": "Coaxing seed from a houseplant aroid means learning to read a spadix the way a sailor reads weather.\n\nThe complete how-to \u2014 link in bio.",
@@ -6043,7 +6043,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d153.jpg"
+    "img_ready": "/images/ig_ready/d153.jpg",
+    "posted_at": "2026-12-02",
+    "ig_media_id": "18035526707686365"
   },
   {
     "id": "d154",
