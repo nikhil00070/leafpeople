@@ -6053,7 +6053,7 @@
     "date": "2026-12-03",
     "phase": "convert",
     "branch": "article-understory",
-    "status": "draft",
+    "status": "posted",
     "title": "The Lab and the Ledger",
     "image": "/images/source/inat/tissue-culture-and-the-rarity-premium-hero.jpg",
     "caption": "Tissue culture promised to end the rarity premium. Instead it redrew the map of what collectors are willing to pay for.\n\nThe economics, in full \u2014 link in bio.",
@@ -6073,7 +6073,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d154.jpg"
+    "img_ready": "/images/ig_ready/d154.jpg",
+    "posted_at": "2026-12-03",
+    "ig_media_id": "18131552539860556"
   },
   {
     "id": "d155",
