@@ -6118,7 +6118,7 @@
     "date": "2026-12-05",
     "phase": "convert",
     "branch": "community-ugc",
-    "status": "draft",
+    "status": "posted",
     "title": "The Quiet Collection",
     "image": "/images/source/inat/the-serious-private-collection-hero.jpg",
     "caption": "Money buys mature Anthurium warocqueanum. Judgment buys the unfashionable seedling beside it.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6138,7 +6138,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d156.jpg"
+    "img_ready": "/images/ig_ready/d156.jpg",
+    "posted_at": "2026-12-05",
+    "ig_media_id": "18125900278974154"
   },
   {
     "id": "d157",
