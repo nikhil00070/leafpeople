@@ -6148,7 +6148,7 @@
     "date": "2026-12-06",
     "phase": "convert",
     "branch": "article-fieldguide",
-    "status": "draft",
+    "status": "posted",
     "title": "Pothos cultivars worth shelf space",
     "image": "/images/source/stock/pothos-cultivars-worth-shelf-space-hero.jpg",
     "caption": "Most pothos are interchangeable. A handful aren't \u2014 here's where the money and the shelf space actually go.\n\nThe complete how-to \u2014 link in bio.",
@@ -6168,7 +6168,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d157.jpg"
+    "img_ready": "/images/ig_ready/d157.jpg",
+    "posted_at": "2026-12-06",
+    "ig_media_id": "18077167184491192"
   },
   {
     "id": "d158",
