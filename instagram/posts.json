@@ -6213,7 +6213,7 @@
     "date": "2026-12-08",
     "phase": "showcase",
     "branch": "rarity-value",
-    "status": "draft",
+    "status": "posted",
     "title": "The Same Plant, Three Prices: What You're Actually Paying For",
     "image": "/images/source/stock/when-same-plant-three-prices-body.jpg",
     "caption": "In one week, a Philodendron spiritus-sancti cutting sold for $80, $240, and $900 \u2014 and none of the buyers were wrong.\n\nThe economics, in full \u2014 link in bio.",
@@ -6238,7 +6238,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d159.jpg"
+    "img_ready": "/images/ig_ready/d159.jpg",
+    "posted_at": "2026-12-08",
+    "ig_media_id": "18128413165935369"
   },
   {
     "id": "d160",
