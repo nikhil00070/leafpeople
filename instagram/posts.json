@@ -6248,7 +6248,7 @@
     "date": "2026-12-09",
     "phase": "showcase",
     "branch": "rainforest-beauty",
-    "status": "draft",
+    "status": "posted",
     "title": "The Fast Bloomer",
     "image": "/images/source/stock/hoya-pubicalyx-body.jpg",
     "caption": "Speckled leaves, near-indestructible vines, and a naming circus that's been selling collectors the same plant twice for years.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
@@ -6273,7 +6273,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d160.jpg"
+    "img_ready": "/images/ig_ready/d160.jpg",
+    "posted_at": "2026-12-09",
+    "ig_media_id": "18135668497700494"
   },
   {
     "id": "d161",
