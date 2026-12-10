@@ -6283,7 +6283,7 @@
     "date": "2026-12-10",
     "phase": "convert",
     "branch": "article-understory",
-    "status": "draft",
+    "status": "posted",
     "title": "The Velvet Problem: Why Dark Anthuriums Resist Every Attempt at a Name",
     "image": "/images/source/stock/the-velvet-anthurium-problem-body.jpg",
     "caption": "Among the most coveted plants in the hobby, dark velvet anthuriums are also the most reliably misidentified \u2014 and the reasons run deeper than sloppy labeling.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6303,7 +6303,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d161.jpg"
+    "img_ready": "/images/ig_ready/d161.jpg",
+    "posted_at": "2026-12-10",
+    "ig_media_id": "18107865098529178"
   },
   {
     "id": "d162",
