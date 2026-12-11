@@ -6313,7 +6313,7 @@
     "date": "2026-12-11",
     "phase": "showcase",
     "branch": "rarity-value",
-    "status": "draft",
+    "status": "posted",
     "title": "Monstera standleyana, the easy climber collectors overlook",
     "image": "/images/source/inat/monstera-standleyana-inat.jpg",
     "caption": "A vining Monstera with strap leaves, no fenestrations to wait for, and the manners of a houseplant that wants to grow.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
@@ -6340,7 +6340,9 @@
     },
     "reel": true,
     "img_ready": "/images/ig_ready/d162.jpg",
-    "video": "/videos/instagram/d162.mp4"
+    "video": "/videos/instagram/d162.mp4",
+    "posted_at": "2026-12-11",
+    "ig_media_id": "17931201225444107"
   },
   {
     "id": "d163",
