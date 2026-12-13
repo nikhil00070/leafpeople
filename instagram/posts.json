@@ -6380,7 +6380,7 @@
     "date": "2026-12-13",
     "phase": "welcome",
     "branch": "rarest-jungle",
-    "status": "draft",
+    "status": "posted",
     "title": "Anthurium magnificum \u00d7 clarinervium: Reading the Hybrid",
     "image": "/images/source/stock/anthurium-magnificum-clarinervium-hybrids-hero.jpg",
     "caption": "The cross every seller mentions and few actually have \u2014 here's what the real plant looks like, and how to tell from a photo.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
@@ -6405,7 +6405,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d164.jpg"
+    "img_ready": "/images/ig_ready/d164.jpg",
+    "posted_at": "2026-12-13",
+    "ig_media_id": "17959903368321483"
   },
   {
     "id": "d165",
