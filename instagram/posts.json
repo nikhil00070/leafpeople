@@ -6415,7 +6415,7 @@
     "date": "2026-12-14",
     "phase": "convert",
     "branch": "article-understory",
-    "status": "draft",
+    "status": "posted",
     "title": "When to Walk Away",
     "image": "/images/source/stock/when-to-walk-away-from-a-deal-hero.jpg",
     "caption": "The deal usually dies in the last three messages \u2014 if you know what you're reading.\n\nThe economics, in full \u2014 link in bio.",
@@ -6435,7 +6435,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d165.jpg"
+    "img_ready": "/images/ig_ready/d165.jpg",
+    "posted_at": "2026-12-14",
+    "ig_media_id": "18185226241451316"
   },
   {
     "id": "d166",
