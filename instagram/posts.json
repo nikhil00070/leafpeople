@@ -6445,7 +6445,7 @@
     "date": "2026-12-15",
     "phase": "showcase",
     "branch": "collector-culture",
-    "status": "draft",
+    "status": "posted",
     "title": "The Anatomy of an Even Trade",
     "image": "/images/source/stock/trades-versus-sales-hero.jpg",
     "caption": "Money is easy. A fair trade is harder \u2014 and tells you more about a grower than any invoice ever could.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6470,7 +6470,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d166.jpg"
+    "img_ready": "/images/ig_ready/d166.jpg",
+    "posted_at": "2026-12-15",
+    "ig_media_id": "18103920257212851"
   },
   {
     "id": "d167",
