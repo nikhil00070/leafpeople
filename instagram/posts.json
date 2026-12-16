@@ -6480,7 +6480,7 @@
     "date": "2026-12-16",
     "phase": "convert",
     "branch": "article-fieldguide",
-    "status": "draft",
+    "status": "posted",
     "title": "Reading Aroid Roots",
     "image": "/images/source/stock/reading-aroid-roots-hero.jpg",
     "caption": "A field guide to the white, the tan, the mush, and the cheap pothos that will tell you whether your substrate is lying to you.\n\nThe complete how-to \u2014 link in bio.",
@@ -6500,7 +6500,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d167.jpg"
+    "img_ready": "/images/ig_ready/d167.jpg",
+    "posted_at": "2026-12-16",
+    "ig_media_id": "18086441300735626"
   },
   {
     "id": "d168",
