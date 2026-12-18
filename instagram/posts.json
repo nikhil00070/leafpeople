@@ -6545,7 +6545,7 @@
     "date": "2026-12-18",
     "phase": "convert",
     "branch": "community-ugc",
-    "status": "draft",
+    "status": "posted",
     "title": "The Glasshouse Visit",
     "image": "/images/source/stock/visiting-the-glasshouse-hero.jpg",
     "caption": "An afternoon inside another collector's jungle is a privilege, a quiet test, and the fastest education in aroids you can buy.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6565,7 +6565,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d169.jpg"
+    "img_ready": "/images/ig_ready/d169.jpg",
+    "posted_at": "2026-12-18",
+    "ig_media_id": "18138050797688964"
   },
   {
     "id": "d170",
