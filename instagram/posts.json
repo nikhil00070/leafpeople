@@ -6575,7 +6575,7 @@
     "date": "2026-12-19",
     "phase": "concept",
     "branch": "app-learn",
-    "status": "draft",
+    "status": "posted",
     "title": "Reading the Veins",
     "image": "/images/source/stock/reading-aroid-venation-hero.jpg",
     "caption": "Before you trust a vendor's label, trust the geometry of the leaf itself.\n\nThe complete how-to \u2014 link in bio.",
@@ -6595,7 +6595,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d170.jpg"
+    "img_ready": "/images/ig_ready/d170.jpg",
+    "posted_at": "2026-12-19",
+    "ig_media_id": "18293851075290469"
   },
   {
     "id": "d171",
