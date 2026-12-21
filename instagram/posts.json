@@ -6640,7 +6640,7 @@
     "date": "2026-12-21",
     "phase": "convert",
     "branch": "article-understory",
-    "status": "draft",
+    "status": "posted",
     "title": "The Unboxing Triage",
     "image": "/images/source/stock/what-i-throw-away-from-a-delivery-box-hero.jpg",
     "caption": "Every rare-plant delivery arrives with a small archaeology of foam, tape, and damp paper \u2014 here is what gets binned, what gets saved, and what it tells you about the seller.\n\nThe full story's in bio. \ud83c\udf3f",
@@ -6660,7 +6660,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d172.jpg"
+    "img_ready": "/images/ig_ready/d172.jpg",
+    "posted_at": "2026-12-21",
+    "ig_media_id": "18141500708503399"
   },
   {
     "id": "d173",
