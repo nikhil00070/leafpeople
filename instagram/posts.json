@@ -6705,7 +6705,7 @@
     "date": "2026-12-23",
     "phase": "convert",
     "branch": "article-fieldguide",
-    "status": "draft",
+    "status": "posted",
     "title": "Reading New-Leaf Color in Juvenile Anthuriums",
     "image": "/images/source/stock/reading-new-leaf-color-in-juveniles-hero.jpg",
     "caption": "Bronze, red, brown \u2014 the pigments on a half-hardened anthurium leaf are a language, if you learn to read them.\n\nThe complete how-to \u2014 link in bio.",
@@ -6725,7 +6725,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d174.jpg"
+    "img_ready": "/images/ig_ready/d174.jpg",
+    "posted_at": "2026-12-23",
+    "ig_media_id": "18130038581315671"
   },
   {
     "id": "d175",
