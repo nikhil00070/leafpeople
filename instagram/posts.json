@@ -6735,7 +6735,7 @@
     "date": "2026-12-24",
     "phase": "concept",
     "branch": "app-learn",
-    "status": "draft",
+    "status": "posted",
     "title": "The Long Quiet Hour: Repotting a Mature Anthurium",
     "image": "/images/source/stock/repotting-mature-anthuriums-hero.jpg",
     "caption": "A decade of roots, a sharp pair of snips, and the discipline to do almost nothing.\n\nThe complete how-to \u2014 link in bio.",
@@ -6755,7 +6755,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d175.jpg"
+    "img_ready": "/images/ig_ready/d175.jpg",
+    "posted_at": "2026-12-24",
+    "ig_media_id": "18020383295996138"
   },
   {
     "id": "d176",
