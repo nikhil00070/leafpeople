@@ -6765,7 +6765,7 @@
     "date": "2026-12-25",
     "phase": "convert",
     "branch": "article-fieldguide",
-    "status": "draft",
+    "status": "posted",
     "title": "Stromanthe vs. Calathea/Goeppertia: Reading the Prayer-Plant Family",
     "image": "/images/source/stock/stromanthe-vs-calathea-id-hero.jpg",
     "caption": "The Marantaceae all fold their leaves at dusk, but Stromanthe gives itself away in the petiole, the panicle, and the way it clumps.\n\nThe complete how-to \u2014 link in bio.",
@@ -6785,7 +6785,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d176.jpg"
+    "img_ready": "/images/ig_ready/d176.jpg",
+    "posted_at": "2026-12-25",
+    "ig_media_id": "17972594640207697"
   },
   {
     "id": "d177",
