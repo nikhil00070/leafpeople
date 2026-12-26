@@ -16,7 +16,7 @@ export default async function handler(req, res) {
 
   const body = typeof req.body === "string" ? safeJson(req.body) : (req.body || {});
   let limit = parseInt(body.limit, 10);
-  if (!Number.isFinite(limit) || limit < 1 || limit > 200) limit = 40;
+  if (!Number.isFinite(limit) || limit < 1 || limit > 1000) limit = 1000;
 
   const url = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/actions/workflows/${WORKFLOW}/dispatches`;
   const gh = await fetch(url, {

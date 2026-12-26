@@ -53,6 +53,8 @@ h1 { font-family:'Geologica',sans-serif; font-weight:900; font-size:clamp(2.2rem
 .kv:last-child { border-bottom:0; } .kv b { font-weight:700; }
 .help { font-size:.74rem; color:var(--faint); margin-top:.5rem; line-height:1.45; }
 .hl { color:var(--pink); font-weight:700; }
+.lbsort, #ig-lb-filter { font:inherit; font-size:.72rem; padding:3px 10px; border-radius:20px; border:1px solid var(--border-card); background:transparent; color:var(--faint); cursor:pointer; }
+.lbsort.on { background:var(--pink); border-color:var(--pink); color:#fff; }
 .list-row { font-size:.82rem; padding:.3rem 0; border-bottom:1px solid var(--border); display:flex; gap:.6rem; align-items:baseline; }
 .list-row:last-child { border-bottom:0; }
 .list-row .d { color:var(--faint); font-variant-numeric:tabular-nums; min-width:3.4rem; text-align:right; }
@@ -179,6 +181,15 @@ a { color:var(--blue); }
       <div class="card"><h3>Reels vs Static</h3><div id="ig-rv" class="muted" style="font-size:.85rem">Run a refresh.</div></div>
       <div class="card"><h3>Top posts · reach</h3><div id="ig-topbody" class="muted" style="font-size:.85rem">—</div></div>
     </div>
+    <div class="card row-sp"><h3>What works · by creative concept (all-time)</h3><div id="ig-concepts" class="muted" style="font-size:.85rem">Run a refresh.</div></div>
+    <div class="card row-sp"><h3>Leaderboard · every post, all-time</h3>
+      <div style="display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.5rem" id="ig-lb-ctl">
+        <button class="lbsort" data-k="likes">♥ Likes</button><button class="lbsort" data-k="comments">💬 Comments</button>
+        <button class="lbsort" data-k="reach">Reach</button><button class="lbsort" data-k="plays">▶ Plays</button>
+        <button class="lbsort" data-k="shares">↗ Shares</button><button class="lbsort" data-k="saved">🔖 Saves</button>
+        <select id="ig-lb-filter"><option value="">All concepts</option></select>
+      </div>
+      <div id="ig-lb" class="muted" style="font-size:.85rem">—</div></div>
     <div class="card row-sp"><h3>Reel avg watch · hook signal (should rise on hooked reels 🪝)</h3><div id="reel-ret-body" class="muted" style="font-size:.85rem">—</div></div>
     <div class="recs-h">What to do</div>
     <div id="rec-socials"></div>
@@ -334,6 +345,7 @@ async function load() {
   renderSubs(subs);
   renderSocials(insights);
   renderReelRetention(insights, durations);
+  renderLeaderboard(insights);
   renderASC(asc, analytics);
   renderAppAnalytics(appx);
   renderAppUsers(appusers);
@@ -667,6 +679,33 @@ function renderSocials(ins){
     `<div class="list-row"><span class="d">${fmt(p.reach)}</span><span>${p.is_reel?"▶":"🖼"} ${esc(p.label||"")}${p.hook?" 🪝":""}</span></div>`).join("")||"—";
 }
 
+// All-time leaderboard + concept scorecard. Likes/comments = public counts (INCLUDE boosts);
+// reach/plays/saves/shares = insights API (organic only — Meta excludes paid).
+let LB={ins:null,key:"likes",filter:""};
+function renderLeaderboard(ins){
+  if(ins) LB.ins=ins; ins=LB.ins;
+  const el=document.getElementById("ig-lb"), cel=document.getElementById("ig-concepts"); if(!el) return;
+  if(!ins||!(ins.posts||[]).length){ el.innerHTML='<p class="help">Hit "Give me everything" to pull it.</p>'; return; }
+  const posts=ins.posts, cons=ins.concepts||{};
+  const sel=document.getElementById("ig-lb-filter");
+  if(sel.options.length<=1) Object.keys(cons).forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c+" ("+cons[c].count+")";sel.appendChild(o);});
+  if(cel){
+    const names=Object.keys(cons);
+    if(!names.length) cel.innerHTML='<p class="help">Older insights file — refresh to get concept breakdown.</p>';
+    else { const best=names[0];
+      cel.innerHTML=`<table class="tl"><thead><tr><th>Concept</th><th>Posts</th><th>Avg ♥</th><th>Total ♥</th><th>Avg reach</th><th>Avg plays</th></tr></thead><tbody>`+
+        names.map(n=>{const c=cons[n];return `<tr><td>${n===best?'<b class="hl">'+esc(n)+'</b>':esc(n)}</td><td>${c.count}</td><td><b>${fmt(c.avg_likes)}</b></td><td>${fmt(c.likes)}</td><td>${fmt(c.avg_reach)}</td><td>${fmt(c.avg_plays)}</td></tr>`}).join("")+
+        `</tbody></table><div class="help">Sorted by avg likes. <b>Likes include boosted engagement</b>; reach/plays are Meta's organic-only numbers, so boosted posts look bigger on ♥ than on reach.</div>`; }
+  }
+  document.querySelectorAll(".lbsort").forEach(b=>b.classList.toggle("on",b.dataset.k===LB.key));
+  const rows=posts.filter(p=>!LB.filter||p.concept===LB.filter).slice().sort((a,b)=>(b[LB.key]||0)-(a[LB.key]||0)).slice(0,25);
+  el.innerHTML=`<table class="tl"><thead><tr><th>#</th><th>Date</th><th>Post</th><th>♥</th><th>💬</th><th>Reach</th><th>▶</th><th>↗</th><th>🔖</th></tr></thead><tbody>`+
+    rows.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(dlabel(p.date))}</td><td>${p.is_reel?"▶":"🖼"} ${p.permalink?`<a href="${esc(p.permalink)}" target="_blank" rel="noopener">${esc(p.label||"")}</a>`:esc(p.label||"")} <span class="muted">· ${esc(p.concept||"")}</span></td><td><b>${fmt(p.likes||0)}</b></td><td>${fmt(p.comments||0)}</td><td>${fmt(p.reach||0)}</td><td>${p.is_reel?fmt(p.plays||0):"–"}</td><td>${fmt(p.shares||0)}</td><td>${fmt(p.saved||0)}</td></tr>`).join("")+
+    `</tbody></table><div class="help">${posts.length} posts scanned. Click a title to open it on Instagram.</div>`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".lbsort"); if(b){LB.key=b.dataset.k; renderLeaderboard();}});
+document.addEventListener("change",e=>{if(e.target.id==="ig-lb-filter"){LB.filter=e.target.value; renderLeaderboard();}});
+
 function renderReelRetention(ins, durations){
   const el=document.getElementById("reel-ret-body"); if(!el) return;
   if(!ins){ el.innerHTML='<p class="help">Hit "Give me everything" to pull it.</p>'; return; }
@@ -775,7 +814,7 @@ document.getElementById("allBtn").addEventListener("click", async function(){
     step="Refreshing Instagram insights";
     try {
       const ic=new AbortController(); const ito=setTimeout(()=>ic.abort(), 45000);
-      await fetch("/api/run-insights",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({limit:40}),signal:ic.signal}).finally(()=>clearTimeout(ito));
+      await fetch("/api/run-insights",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({limit:1000}),signal:ic.signal}).finally(()=>clearTimeout(ito));
     } catch(e){}
     step="Loading dashboard data";
     await load();

@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       limit:
-        description: "How many recent posts to scan"
+        description: "How many posts to scan (newest first; 1000 = all)"
         required: false
-        default: "40"
+        default: "1000"
 
 jobs:
   insights:

@@ -86,11 +86,42 @@ def posts_index():
         for p in posts:
             key = _norm((p.get("caption") or "").split("\n")[0])
             if key:
-                out[key] = {"day": p.get("day"), "title": p.get("title", ""),
+                out[key] = {"day": p.get("day"), "title": p.get("title", ""), "id": p.get("id", ""),
                             "reel": bool(p.get("reel")), "hook": p.get("hook")}
     except Exception:
         pass
     return out
+
+
+# Creative concept per post, from its posts.json id — lets the dashboard answer "which KIND of
+# reel works" (the woman-with-plant model reels vs funny vs rainforest vs plant spotlights).
+CONCEPTS = [("model-", "Model + plant"), ("b2-", "Funny plant-person"), ("b3-", "Rainforest (back view)")]
+
+
+def concept(meta, is_reel):
+    pid = (meta or {}).get("id") or ""
+    for pre, name in CONCEPTS:
+        if pid.startswith(pre):
+            return name
+    return "Plant reel" if is_reel else "Image"
+
+
+def all_media(uid, fields, limit):
+    """Every media up to `limit`, following Graph API paging (one page is max ~100). The old
+    single-page fetch only ever saw the newest 40 posts, so the Jun–Jul model reels (our best
+    performers, many boosted) silently fell off the dashboard."""
+    out, params, path = [], {"fields": fields, "limit": min(limit, 100)}, f"{uid}/media"
+    while path and len(out) < limit:
+        page = graph(path, params)
+        out += page.get("data", [])
+        nxt = (page.get("paging") or {}).get("next")
+        if not nxt:
+            break
+        after = (page.get("paging") or {}).get("cursors", {}).get("after")
+        if not after:
+            break
+        params = {"fields": fields, "limit": min(limit - len(out), 100), "after": after}
+    return out[:limit]
 
 
 def rate(m):
@@ -102,13 +133,28 @@ def fmt(n):
     return f"{n:,}" if isinstance(n, int) else (f"{n:.1f}" if isinstance(n, float) else str(n))
 
 
+def concept_summary(rows):
+    out = {}
+    for r in rows:
+        c = out.setdefault(r["concept"], {"count": 0, "likes": 0, "comments": 0, "reach": 0, "plays": 0, "saved": 0, "shares": 0})
+        c["count"] += 1
+        for k in ("likes", "comments", "reach", "plays", "saved", "shares"):
+            c[k] += r.get(k) or 0
+    for c in out.values():
+        n = c["count"] or 1
+        c["avg_likes"] = round(c["likes"] / n, 1)
+        c["avg_reach"] = round(c["reach"] / n)
+        c["avg_plays"] = round(c["plays"] / n)
+    return dict(sorted(out.items(), key=lambda kv: -kv[1]["avg_likes"]))
+
+
 def main():
     global TOKEN
     TOKEN = os.environ.get("IG_TOKEN")
     uid = os.environ.get("IG_USER_ID")
     if not TOKEN or not uid:
         sys.exit("IG_TOKEN / IG_USER_ID not set")
-    limit = int(os.environ.get("IG_LIMIT", "40"))
+    limit = int(os.environ.get("IG_LIMIT") or "1000")   # default: every post
     pidx = posts_index()
 
     acct = graph(uid, {"fields": "username,followers_count,media_count"})
@@ -127,7 +173,7 @@ def main():
         pass
 
     fields = "id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count"
-    media = graph(f"{uid}/media", {"fields": fields, "limit": limit}).get("data", [])
+    media = all_media(uid, fields, limit)
     rows = []
     for m in media:
         ins = media_insights(m)
@@ -147,6 +193,8 @@ def main():
             "label": (f"d{meta['day']} {meta['title']}" if meta else (m.get("caption", "")[:42]).replace("\n", " ")),
             "hook": meta.get("hook") if meta else None,
             "is_reel": m.get("media_product_type") == "REELS",
+            "concept": concept(meta, m.get("media_product_type") == "REELS"),
+            "permalink": m.get("permalink"),
         })
 
     print("=" * 72)
@@ -180,6 +228,9 @@ def main():
             "images": {"count": len(imgs), "avg_reach": round(avg(imgs, "reach")),
                        "avg_eng_pct": round(sum(rate(r) for r in imgs) / len(imgs) * 100, 1) if imgs else 0},
         },
+        # Likes/comments are the media's public counts (INCLUDE boosted/paid engagement); reach,
+        # saves, shares and plays come from the insights API, which Meta reports ORGANIC-ONLY.
+        "concepts": concept_summary(rows),
         "posts": [{**r, "eng_pct": round(rate(r) * 100, 1)} for r in rows],
         "diag": DIAG or None,   # non-null = insights reads are failing (likely a missing scope)
     }
