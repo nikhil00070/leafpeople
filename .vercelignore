@@ -16,9 +16,12 @@ IG_AUTOMATION_SETUP.md
 # NOTE: images/source/inat, images/source/book, and images/ig_ready are NOT
 # excluded — they ARE served (article heroes/bodies + the Instagram page).
 # ------------------------------------------------------------------------
-Plant ID                    # Internal plant-ID working material (70MB) — not served
-pipeline                    # Python/JS article+image generators — build tooling, not served
-_reel_masters               # Raw reel masters (also gitignored)
+# Internal plant-ID working material (70MB) — not served
+Plant ID
+# Python/JS article+image generators — build tooling, not served
+pipeline
+# Raw reel masters (also gitignored)
+_reel_masters
 Facebook Devloper Options
 
 # secrets — never upload (Vercel CLI uses .vercelignore INSTEAD of .gitignore)
