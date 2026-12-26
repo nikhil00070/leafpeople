@@ -6818,32 +6818,35 @@
     "img_ready": "/images/ig_ready/d177.jpg"
   },
   {
-    "id": "d178",
+    "id": "omni-01",
     "day": 204,
     "date": "2026-12-27",
-    "phase": "convert",
-    "branch": "article-fieldguide",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "The Post-Flush Rest",
-    "image": "/images/source/inat/the-post-flush-rest-hero.jpg",
-    "caption": "The quiet weeks between leaves are when an aroid actually decides what it will become.\n\nThe complete how-to \u2014 link in bio.",
+    "title": "Leaving in 2026: soggy soil",
+    "image": "/images/instagram/omni-01-cover.jpg",
+    "img_ready": "/images/instagram/omni-01-cover.jpg",
+    "video": "/videos/instagram/omni-01.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "What plant habit are you leaving behind?",
     "hashtags": [
       "#leafpeopleapp",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
-    "cta": "Read it / get it \u2014 link in bio. @leafpeople.app",
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Leaving in 2026: soggy soil",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d178.jpg"
+    }
   },
   {
     "id": "d179",
@@ -7980,5 +7983,33 @@
       "reach": 0
     },
     "img_ready": "/images/ig_ready/d213.jpg"
+  },
+  {
+    "id": "d178",
+    "day": 241,
+    "date": "2027-02-02",
+    "phase": "convert",
+    "branch": "article-fieldguide",
+    "status": "draft",
+    "title": "The Post-Flush Rest",
+    "image": "/images/source/inat/the-post-flush-rest-hero.jpg",
+    "caption": "The quiet weeks between leaves are when an aroid actually decides what it will become.\n\nThe complete how-to \u2014 link in bio.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Read it / get it \u2014 link in bio. @leafpeople.app",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d178.jpg"
   }
 ]

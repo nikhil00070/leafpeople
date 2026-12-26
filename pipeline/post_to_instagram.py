@@ -126,9 +126,11 @@ def graph_get(path, params):
         raise RuntimeError(f"Graph API {e.code} on GET {path}: {body}") from None
 
 
-def publish(ig_user_id, token, image_url, caption):
-    container = graph_post(f"{ig_user_id}/media",
-                           {"image_url": image_url, "caption": caption, "access_token": token})
+def publish(ig_user_id, token, image_url, caption, ai=False):
+    params = {"image_url": image_url, "caption": caption, "access_token": token}
+    if ai:
+        params["is_ai_generated"] = "true"   # Instagram's "AI info" label
+    container = graph_post(f"{ig_user_id}/media", params)
     cid = container["id"]
     log(f"created media container {cid}")
     last = None
@@ -144,12 +146,14 @@ def publish(ig_user_id, token, image_url, caption):
     raise RuntimeError(f"publish did not return a media id (last error: {last})")
 
 
-def publish_reel(ig_user_id, token, video_url, caption, cover_url=None):
+def publish_reel(ig_user_id, token, video_url, caption, cover_url=None, ai=False):
     """Publish a Reel. Video containers process async, so poll status_code until FINISHED before publishing."""
     params = {"media_type": "REELS", "video_url": video_url, "caption": caption,
               "share_to_feed": "true", "access_token": token}
     if cover_url:
         params["cover_url"] = cover_url
+    if ai:
+        params["is_ai_generated"] = "true"   # required for realistic AI video, or IG stops recommending it
     container = graph_post(f"{ig_user_id}/media", params)
     cid = container["id"]
     log(f"created reel container {cid}; waiting for video processing...")
@@ -225,6 +229,8 @@ def main():
     video_rel = post.get("video") or f"/videos/instagram/d{day:02d}.mp4"
     is_reel = bool(post.get("reel")) and (ROOT / video_rel.lstrip("/")).exists()
     fmt = "REEL" if is_reel else "image"
+    ai = bool(post.get("ai_generated"))
+    log(f"AI label: {'on' if ai else 'off'}")
 
     log(f"DUE: day {day} · {post.get('title', '')} · branch={post.get('branch')} · format={fmt}")
     log(f"{'video' if is_reel else 'image'}: {base + (video_rel if is_reel else image_rel)}")
@@ -251,12 +257,12 @@ def main():
     media_id = None
     if is_reel:
         try:
-            media_id = publish_reel(uid, token, base + video_rel, caption, cover_url=image_url)
+            media_id = publish_reel(uid, token, base + video_rel, caption, cover_url=image_url, ai=ai)
             log(f"PUBLISHED reel {media_id}")
         except Exception as e:  # never lose the day to a reel hiccup — fall back to the image
             log(f"WARNING: reel publish failed ({e}); falling back to feed image.")
     if not media_id:
-        media_id = publish(uid, token, image_url, caption)
+        media_id = publish(uid, token, image_url, caption, ai=ai)
         log(f"PUBLISHED media {media_id}")
 
     if first_comment:
