@@ -146,6 +146,9 @@ def main(argv):
     for a, b in moves:                          # after the queue is saved, so a stop here is picked up next run
         b.parent.mkdir(parents=True, exist_ok=True)
         a.replace(b)
+        files.append(str(b.relative_to(ROOT)))
+        if git("ls-files", "--", str(a.relative_to(ROOT))).stdout:      # record that it left reel_hold/
+            files.append(str(a.relative_to(ROOT)))
     for r in added:
         print(f"  {r['date']}  #{r['n']:<2} {r['hook']}")
     for r in late:
