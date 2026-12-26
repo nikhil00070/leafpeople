@@ -53,3 +53,25 @@ jobs:
               echo "push attempt $attempt rejected; retrying after fetch"; sleep 5
             done
           fi
+
+      # Reels waiting in reel_hold/ join the queue two weeks before their date.
+      # Runs last, and even if posting failed, so it can never hold up the day's post.
+      - name: Land upcoming reels in the queue
+        if: always()
+        run: |
+          git config user.name "leaf-people-bot"
+          git config user.email "bot@percentearth.co"
+          python pipeline/queue_omni_reels.py --land 14
+          git add -A -- instagram/posts.json videos/instagram images/instagram
+          if [ -d reel_hold ] || git ls-files --error-unmatch reel_hold >/dev/null 2>&1; then git add -A -- reel_hold; fi
+          if git diff --cached --quiet; then
+            echo "No reels to land today."
+          else
+            git commit -m "Instagram: land upcoming reels in the queue"
+            pushed=0
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push; then pushed=1; break; fi
+              echo "push attempt $attempt rejected; retrying after fetch"; sleep 5
+            done
+            [ "$pushed" = 1 ]
+          fi

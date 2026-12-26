@@ -24,3 +24,6 @@ Facebook Devloper Options
 # secrets — never upload (Vercel CLI uses .vercelignore INSTEAD of .gitignore)
 .env
 .env.*
+
+# Finished reels waiting for their turn in the Instagram queue. Kept off the site until they land.
+reel_hold
