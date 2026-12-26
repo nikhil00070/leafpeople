@@ -6879,32 +6879,35 @@
     "img_ready": "/images/ig_ready/d179.jpg"
   },
   {
-    "id": "d180",
+    "id": "omni-02",
     "day": 206,
     "date": "2026-12-29",
-    "phase": "concept",
-    "branch": "app-learn",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "What You Actually Bought: Chimeric vs. Genetic Variegation",
-    "image": "/images/source/stock/variegation-genetics-plain-english-hero.jpg",
-    "caption": "Most of the white on your plants is a genetic accident held together by one stubborn cell line \u2014 and a single bad cutting can erase it.\n\nThe complete how-to \u2014 link in bio.",
+    "title": "My 2027 prediction: velvet wins",
+    "image": "/images/instagram/omni-02-cover.jpg",
+    "img_ready": "/images/instagram/omni-02-cover.jpg",
+    "video": "/videos/instagram/omni-02.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Agree, or team variegation?",
     "hashtags": [
       "#leafpeopleapp",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
-    "cta": "We built the tool for this. @leafpeople.app \u00b7 link in bio.",
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "My 2027 prediction: velvet wins",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d180.jpg"
+    }
   },
   {
     "id": "d181",
@@ -6935,32 +6938,35 @@
     "img_ready": "/images/ig_ready/d181.jpg"
   },
   {
-    "id": "d182",
+    "id": "omni-05",
     "day": 208,
     "date": "2026-12-31",
-    "phase": "concept",
-    "branch": "app-learn",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Watering Rare Aroids by Weight",
-    "image": "/images/source/stock/watering-rare-aroids-by-weight-body.jpg",
-    "caption": "Throw away the calendar. A cheap kitchen scale will tell you, to the gram, what your philodendron actually wants.\n\nThe complete how-to \u2014 link in bio.",
+    "title": "5 pm vs. midnight",
+    "image": "/images/instagram/omni-05-cover.jpg",
+    "img_ready": "/images/instagram/omni-05-cover.jpg",
+    "video": "/videos/instagram/omni-05.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Happy New Year from the plant shelf.",
     "hashtags": [
       "#leafpeopleapp",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
-    "cta": "We built the tool for this. @leafpeople.app \u00b7 link in bio.",
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "5 pm vs. midnight",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d182.jpg"
+    }
   },
   {
     "id": "d183",
@@ -6996,37 +7002,35 @@
     "img_ready": "/images/ig_ready/d183.jpg"
   },
   {
-    "id": "d184",
+    "id": "omni-03",
     "day": 210,
     "date": "2027-01-02",
-    "phase": "showcase",
-    "branch": "rainforest-beauty",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "The Monstera adansonii Complex, Untangled",
-    "image": "/images/source/stock/monstera-adansonii-archipelago-hero.jpg",
-    "caption": "Wide form, narrow form, round form, and the archipelago of names that arrive on the same shipping invoice.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "2027 plan: fewer plants. Reality:",
+    "image": "/images/instagram/omni-03-cover.jpg",
+    "img_ready": "/images/instagram/omni-03-cover.jpg",
+    "video": "/videos/instagram/omni-03.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Be honest. How many are you at?",
     "hashtags": [
       "#leafpeopleapp",
-      "#rainforest",
-      "#understory",
-      "#junglevibes",
-      "#tropicalplants",
-      "#greenery",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "2027 plan: fewer plants. Reality:",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d184.jpg"
+    }
   },
   {
     "id": "d185",
@@ -7095,37 +7099,35 @@
     "img_ready": "/images/ig_ready/d186.jpg"
   },
   {
-    "id": "d187",
+    "id": "omni-06",
     "day": 213,
     "date": "2027-01-05",
-    "phase": "showcase",
-    "branch": "leaf-texture",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Stained Glass: The Case for Hoyas as the Hobby's Greatest Leaf Show",
-    "image": "/images/instagram/hoya-callistophylla.png",
-    "caption": "Beneath the waxy blooms that made hoyas famous, a leaf show of cathedral-window drama has been quietly making the strongest case in the hobby.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "New year, big chop",
+    "image": "/images/instagram/omni-06-cover.jpg",
+    "img_ready": "/images/instagram/omni-06-cover.jpg",
+    "video": "/videos/instagram/omni-06.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Send this to someone who's scared of scissors.",
     "hashtags": [
       "#leafpeopleapp",
-      "#leafporn",
-      "#venation",
-      "#botanicaldetail",
-      "#macrophotography",
-      "#foliagelove",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "New year, big chop",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d187.jpg"
+    }
   },
   {
     "id": "d188",
@@ -7161,37 +7163,35 @@
     "img_ready": "/images/ig_ready/d188.jpg"
   },
   {
-    "id": "d189",
+    "id": "omni-41",
     "day": 215,
     "date": "2027-01-07",
-    "phase": "showcase",
-    "branch": "rainforest-beauty",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Variegation in Gold: The Marbled-Yellow Deliciosa and the Chase for a Perfect Mustard Leaf",
-    "image": "/images/source/stock/monstera-aurea-body.jpg",
-    "caption": "Aurea variegation runs by different rules than albo \u2014 understanding why changes how you grow, select, and obsess over Monstera deliciosa.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "Seven years of waiting. Then this.",
+    "image": "/images/instagram/omni-41-cover.jpg",
+    "img_ready": "/images/instagram/omni-41-cover.jpg",
+    "video": "/videos/instagram/omni-41.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "How long did yours take?",
     "hashtags": [
       "#leafpeopleapp",
-      "#rainforest",
-      "#understory",
-      "#junglevibes",
-      "#tropicalplants",
-      "#greenery",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Seven years of waiting. Then this.",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d189.jpg"
+    }
   },
   {
     "id": "d190",
@@ -7260,38 +7260,35 @@
     "img_ready": "/images/ig_ready/d191.jpg"
   },
   {
-    "id": "d192",
+    "id": "omni-09",
     "day": 218,
     "date": "2027-01-10",
-    "phase": "welcome",
-    "branch": "jungle-escape",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Fenestration Like Fire: The Leaf Patterns That Define Monstera Identity",
-    "image": "/images/source/stock/monstera-burle-marx-flame-body.jpg",
-    "caption": "The holes in a Monstera leaf are not decoration \u2014 they are a signature, and learning to read them changes how you see the whole genus.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "Where did all your money go?",
+    "image": "/images/instagram/omni-09-cover.jpg",
+    "img_ready": "/images/instagram/omni-09-cover.jpg",
+    "video": "/videos/instagram/omni-09.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "What's the most you've paid for one leaf?",
     "hashtags": [
       "#leafpeopleapp",
-      "#rainforest",
-      "#jungle",
-      "#biophilia",
-      "#naturelovers",
-      "#botanicalescape",
-      "#calm",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
-    "cta": "Welcome to Leaf People \u2014 follow @leafpeople.app and we'll take you to the jungle every day.",
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Where did all your money go?",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d192.jpg"
+    }
   },
   {
     "id": "d193",
@@ -7327,37 +7324,35 @@
     "img_ready": "/images/ig_ready/d193.jpg"
   },
   {
-    "id": "d194",
+    "id": "omni-08",
     "day": 220,
     "date": "2027-01-12",
-    "phase": "showcase",
-    "branch": "leaf-texture",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Texture as the Whole Point",
-    "image": "/images/source/inat/anthurium-corrugatum.jpg",
-    "caption": "The quilted surface of a bullate Anthurium isn't ornament \u2014 it's the entire argument.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "If you've never killed a plant, you're not trying",
+    "image": "/images/instagram/omni-08-cover.jpg",
+    "img_ready": "/images/instagram/omni-08-cover.jpg",
+    "video": "/videos/instagram/omni-08.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Name the plant you lost. We're listening.",
     "hashtags": [
       "#leafpeopleapp",
-      "#leafporn",
-      "#venation",
-      "#botanicaldetail",
-      "#macrophotography",
-      "#foliagelove",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "If you've never killed a plant, you're not trying",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d194.jpg"
+    }
   },
   {
     "id": "d195",
@@ -7426,37 +7421,35 @@
     "img_ready": "/images/ig_ready/d196.jpg"
   },
   {
-    "id": "d197",
+    "id": "omni-15",
     "day": 223,
     "date": "2027-01-15",
-    "phase": "showcase",
-    "branch": "rainforest-beauty",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "The Shapeshifter",
-    "image": "/images/source/stock/monstera-dubia-body.jpg",
-    "caption": "A shingling juvenile that hugs bark like a postage stamp will, given time and a surface to climb, become something you might not recognize as the same plant.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "It's January. My philodendron thinks it's October.",
+    "image": "/images/instagram/omni-15-cover.jpg",
+    "img_ready": "/images/instagram/omni-15-cover.jpg",
+    "video": "/videos/instagram/omni-15.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Which leaf color is your favorite?",
     "hashtags": [
       "#leafpeopleapp",
-      "#rainforest",
-      "#understory",
-      "#junglevibes",
-      "#tropicalplants",
-      "#greenery",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "It's January. My philodendron thinks it's October.",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d197.jpg"
+    }
   },
   {
     "id": "d198",
@@ -7492,37 +7485,35 @@
     "img_ready": "/images/ig_ready/d198.jpg"
   },
   {
-    "id": "d199",
+    "id": "omni-10",
     "day": 225,
     "date": "2027-01-17",
-    "phase": "welcome",
-    "branch": "rarest-jungle",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Anthurium crystallinum vs. clarinervium \u2014 the two everyone confuses, told apart for good",
-    "image": "/images/source/stock/anthurium-crystallinum-vs-clarinervium-body.jpg",
-    "caption": "Same silver veins, same velvet finish, two very different plants \u2014 sort them out by petiole, leaf shape, and how they hold themselves.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "What's it like dating a plant person?",
+    "image": "/images/instagram/omni-10-cover.jpg",
+    "img_ready": "/images/instagram/omni-10-cover.jpg",
+    "video": "/videos/instagram/omni-10.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Tag the one who has to walk sideways.",
     "hashtags": [
       "#leafpeopleapp",
-      "#rarearoids",
-      "#anthurium",
-      "#velvetanthurium",
-      "#darkleafanthurium",
-      "#aroidsofinstagram",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
-    "cta": "Welcome to Leaf People \u2014 follow @leafpeople.app and we'll take you to the jungle every day.",
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "What's it like dating a plant person?",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d199.jpg"
+    }
   },
   {
     "id": "d200",
@@ -7591,37 +7582,35 @@
     "img_ready": "/images/ig_ready/d201.jpg"
   },
   {
-    "id": "d202",
+    "id": "omni-11",
     "day": 228,
     "date": "2027-01-20",
-    "phase": "showcase",
-    "branch": "velvet-anthurium",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "The Cult of the Cup Spathe",
-    "image": "/images/source/inat/anthurium-cupulispathum.jpg",
-    "caption": "The anthuriums nobody at the party recognizes are the ones worth knowing.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "Plant people are 94% calmer, according to a study I just made up",
+    "image": "/images/instagram/omni-11-cover.jpg",
+    "img_ready": "/images/instagram/omni-11-cover.jpg",
+    "video": "/videos/instagram/omni-11.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Peer reviewed by my monstera.",
     "hashtags": [
       "#leafpeopleapp",
-      "#anthurium",
-      "#velvetanthurium",
-      "#darkleafanthurium",
-      "#rarearoids",
-      "#anthuriumlove",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Plant people are 94% calmer, according to a study I just made up",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d202.jpg"
+    }
   },
   {
     "id": "d203",
@@ -7657,37 +7646,35 @@
     "img_ready": "/images/ig_ready/d203.jpg"
   },
   {
-    "id": "d204",
+    "id": "omni-07",
     "day": 230,
     "date": "2027-01-22",
-    "phase": "showcase",
-    "branch": "leaf-texture",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Keeping Rhizomatous and Rex Begonias Alive",
-    "image": "/images/source/stock/begonia-rex-care-hero.jpg",
-    "caption": "The genus that rewards restraint \u2014 get the substrate and humidity right, and the rest is patience.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "8 leaves in 8 seconds",
+    "image": "/images/instagram/omni-07-cover.jpg",
+    "img_ready": "/images/instagram/omni-07-cover.jpg",
+    "video": "/videos/instagram/omni-07.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Pick one. Only one.",
     "hashtags": [
       "#leafpeopleapp",
-      "#leafporn",
-      "#venation",
-      "#botanicaldetail",
-      "#macrophotography",
-      "#foliagelove",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "8 leaves in 8 seconds",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d204.jpg"
+    }
   },
   {
     "id": "d205",
@@ -7756,37 +7743,35 @@
     "img_ready": "/images/ig_ready/d206.jpg"
   },
   {
-    "id": "d207",
+    "id": "omni-14",
     "day": 233,
     "date": "2027-01-25",
-    "phase": "showcase",
-    "branch": "leaf-texture",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "Philodendron luxurians and its near-relations: chasing the dark forest blue",
-    "image": "/images/source/stock/philodendron-luxurians-body.jpg",
-    "caption": "A guide to the Choc\u00f3's most coveted velvet climber, the species it gets confused with, and how to grow it without losing the bloom.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "POV: you finally slowed down",
+    "image": "/images/instagram/omni-14-cover.jpg",
+    "img_ready": "/images/instagram/omni-14-cover.jpg",
+    "video": "/videos/instagram/omni-14.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Save this for Monday.",
     "hashtags": [
       "#leafpeopleapp",
-      "#leafporn",
-      "#venation",
-      "#botanicaldetail",
-      "#macrophotography",
-      "#foliagelove",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "POV: you finally slowed down",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d207.jpg"
+    }
   },
   {
     "id": "d208",
@@ -7822,37 +7807,35 @@
     "img_ready": "/images/ig_ready/d208.jpg"
   },
   {
-    "id": "d209",
+    "id": "omni-12",
     "day": 235,
     "date": "2027-01-27",
-    "phase": "showcase",
-    "branch": "rarity-value",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "A Species, Not a Cultivar",
-    "image": "/images/source/stock/philodendron-lynnhannoniae-body.jpg",
-    "caption": "In a hobby drowning in tissue-cultured hybrids and fantasy names, the true-species philodendron is a quiet act of resistance.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "You came for this one. You left with that one.",
+    "image": "/images/instagram/omni-12-cover.jpg",
+    "img_ready": "/images/instagram/omni-12-cover.jpg",
+    "video": "/videos/instagram/omni-12.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Which one ruined your budget?",
     "hashtags": [
       "#leafpeopleapp",
+      "#aroids",
       "#rareplants",
-      "#variegata",
-      "#plantcollector",
-      "#aroidcollector",
-      "#unicornplant",
-      "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "You came for this one. You left with that one.",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d209.jpg"
+    }
   },
   {
     "id": "d210",
@@ -7921,37 +7904,35 @@
     "img_ready": "/images/ig_ready/d211.jpg"
   },
   {
-    "id": "d212",
+    "id": "omni-13",
     "day": 238,
     "date": "2027-01-30",
-    "phase": "showcase",
-    "branch": "rainforest-beauty",
+    "phase": "lifestyle",
+    "branch": "model-reels",
     "status": "draft",
-    "title": "A Waterfall of Fuzz",
-    "image": "/images/source/stock/hoya-linearis-body.jpg",
-    "caption": "The needle-leaved Himalayan cliff-dweller that grows like green hair \u2014 and hates exactly what most hoyas love.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "title": "Out of office. Ask the anthuriums.",
+    "image": "/images/instagram/omni-13-cover.jpg",
+    "img_ready": "/images/instagram/omni-13-cover.jpg",
+    "video": "/videos/instagram/omni-13.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Forward this to your boss.",
     "hashtags": [
       "#leafpeopleapp",
-      "#rainforest",
-      "#understory",
-      "#junglevibes",
-      "#tropicalplants",
-      "#greenery",
+      "#aroids",
       "#rareplants",
-      "#rarearoids",
       "#aroidsofinstagram",
-      "#houseplant",
-      "#aroids"
+      "#houseplant"
     ],
     "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Out of office. Ask the anthuriums.",
     "metrics": {
       "likes": 0,
       "comments": 0,
       "saves": 0,
       "follows": 0,
       "reach": 0
-    },
-    "img_ready": "/images/ig_ready/d212.jpg"
+    }
   },
   {
     "id": "d213",
@@ -7987,6 +7968,37 @@
     "img_ready": "/images/ig_ready/d213.jpg"
   },
   {
+    "id": "omni-18",
+    "day": 240,
+    "date": "2027-02-01",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "Wait for the bridge",
+    "image": "/images/instagram/omni-18-cover.jpg",
+    "img_ready": "/images/instagram/omni-18-cover.jpg",
+    "video": "/videos/instagram/omni-18.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Are you crossing it?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Wait for the bridge",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
     "id": "d178",
     "day": 241,
     "date": "2027-02-02",
@@ -8013,5 +8025,768 @@
       "reach": 0
     },
     "img_ready": "/images/ig_ready/d178.jpg"
+  },
+  {
+    "id": "d180",
+    "day": 242,
+    "date": "2027-02-03",
+    "phase": "concept",
+    "branch": "app-learn",
+    "status": "draft",
+    "title": "What You Actually Bought: Chimeric vs. Genetic Variegation",
+    "image": "/images/source/stock/variegation-genetics-plain-english-hero.jpg",
+    "caption": "Most of the white on your plants is a genetic accident held together by one stubborn cell line \u2014 and a single bad cutting can erase it.\n\nThe complete how-to \u2014 link in bio.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "We built the tool for this. @leafpeople.app \u00b7 link in bio.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d180.jpg"
+  },
+  {
+    "id": "omni-51",
+    "day": 243,
+    "date": "2027-02-04",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "Hiking for the view. Stopping for the leaf.",
+    "image": "/images/instagram/omni-51-cover.jpg",
+    "img_ready": "/images/instagram/omni-51-cover.jpg",
+    "video": "/videos/instagram/omni-51.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Be honest: view or leaf?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Hiking for the view. Stopping for the leaf.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d182",
+    "day": 244,
+    "date": "2027-02-05",
+    "phase": "concept",
+    "branch": "app-learn",
+    "status": "draft",
+    "title": "Watering Rare Aroids by Weight",
+    "image": "/images/source/stock/watering-rare-aroids-by-weight-body.jpg",
+    "caption": "Throw away the calendar. A cheap kitchen scale will tell you, to the gram, what your philodendron actually wants.\n\nThe complete how-to \u2014 link in bio.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "We built the tool for this. @leafpeople.app \u00b7 link in bio.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d182.jpg"
+  },
+  {
+    "id": "omni-26",
+    "day": 245,
+    "date": "2027-02-06",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "I bought the plant. He signed the lease.",
+    "image": "/images/instagram/omni-26-cover.jpg",
+    "img_ready": "/images/instagram/omni-26-cover.jpg",
+    "video": "/videos/instagram/omni-26.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Show us your landlord.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "I bought the plant. He signed the lease.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d184",
+    "day": 246,
+    "date": "2027-02-07",
+    "phase": "showcase",
+    "branch": "rainforest-beauty",
+    "status": "draft",
+    "title": "The Monstera adansonii Complex, Untangled",
+    "image": "/images/source/stock/monstera-adansonii-archipelago-hero.jpg",
+    "caption": "Wide form, narrow form, round form, and the archipelago of names that arrive on the same shipping invoice.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rainforest",
+      "#understory",
+      "#junglevibes",
+      "#tropicalplants",
+      "#greenery",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d184.jpg"
+  },
+  {
+    "id": "d187",
+    "day": 247,
+    "date": "2027-02-08",
+    "phase": "showcase",
+    "branch": "leaf-texture",
+    "status": "draft",
+    "title": "Stained Glass: The Case for Hoyas as the Hobby's Greatest Leaf Show",
+    "image": "/images/instagram/hoya-callistophylla.png",
+    "caption": "Beneath the waxy blooms that made hoyas famous, a leaf show of cathedral-window drama has been quietly making the strongest case in the hobby.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#leafporn",
+      "#venation",
+      "#botanicaldetail",
+      "#macrophotography",
+      "#foliagelove",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d187.jpg"
+  },
+  {
+    "id": "omni-33",
+    "day": 248,
+    "date": "2027-02-09",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "The tiny gardener",
+    "image": "/images/instagram/omni-33-cover.jpg",
+    "img_ready": "/images/instagram/omni-33-cover.jpg",
+    "video": "/videos/instagram/omni-33.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "How many do you need for your collection?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "The tiny gardener",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d189",
+    "day": 249,
+    "date": "2027-02-10",
+    "phase": "showcase",
+    "branch": "rainforest-beauty",
+    "status": "draft",
+    "title": "Variegation in Gold: The Marbled-Yellow Deliciosa and the Chase for a Perfect Mustard Leaf",
+    "image": "/images/source/stock/monstera-aurea-body.jpg",
+    "caption": "Aurea variegation runs by different rules than albo \u2014 understanding why changes how you grow, select, and obsess over Monstera deliciosa.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rainforest",
+      "#understory",
+      "#junglevibes",
+      "#tropicalplants",
+      "#greenery",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d189.jpg"
+  },
+  {
+    "id": "omni-17",
+    "day": 250,
+    "date": "2027-02-11",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "POV: your coffee table has weather",
+    "image": "/images/instagram/omni-17-cover.jpg",
+    "img_ready": "/images/instagram/omni-17-cover.jpg",
+    "video": "/videos/instagram/omni-17.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Would you water it or just stare?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "POV: your coffee table has weather",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d192",
+    "day": 251,
+    "date": "2027-02-12",
+    "phase": "welcome",
+    "branch": "jungle-escape",
+    "status": "draft",
+    "title": "Fenestration Like Fire: The Leaf Patterns That Define Monstera Identity",
+    "image": "/images/source/stock/monstera-burle-marx-flame-body.jpg",
+    "caption": "The holes in a Monstera leaf are not decoration \u2014 they are a signature, and learning to read them changes how you see the whole genus.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rainforest",
+      "#jungle",
+      "#biophilia",
+      "#naturelovers",
+      "#botanicalescape",
+      "#calm",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Welcome to Leaf People \u2014 follow @leafpeople.app and we'll take you to the jungle every day.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d192.jpg"
+  },
+  {
+    "id": "d194",
+    "day": 252,
+    "date": "2027-02-13",
+    "phase": "showcase",
+    "branch": "leaf-texture",
+    "status": "draft",
+    "title": "Texture as the Whole Point",
+    "image": "/images/source/inat/anthurium-corrugatum.jpg",
+    "caption": "The quilted surface of a bullate Anthurium isn't ornament \u2014 it's the entire argument.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#leafporn",
+      "#venation",
+      "#botanicaldetail",
+      "#macrophotography",
+      "#foliagelove",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d194.jpg"
+  },
+  {
+    "id": "omni-32",
+    "day": 253,
+    "date": "2027-02-14",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "Skip the roses. Send a velvet heart.",
+    "image": "/images/instagram/omni-32-cover.jpg",
+    "img_ready": "/images/instagram/omni-32-cover.jpg",
+    "video": "/videos/instagram/omni-32.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Send this to someone who needs the hint.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Skip the roses. Send a velvet heart.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d197",
+    "day": 254,
+    "date": "2027-02-15",
+    "phase": "showcase",
+    "branch": "rainforest-beauty",
+    "status": "draft",
+    "title": "The Shapeshifter",
+    "image": "/images/source/stock/monstera-dubia-body.jpg",
+    "caption": "A shingling juvenile that hugs bark like a postage stamp will, given time and a surface to climb, become something you might not recognize as the same plant.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rainforest",
+      "#understory",
+      "#junglevibes",
+      "#tropicalplants",
+      "#greenery",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d197.jpg"
+  },
+  {
+    "id": "omni-16",
+    "day": 255,
+    "date": "2027-02-16",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "How I expect you to react to one new leaf",
+    "image": "/images/instagram/omni-16-cover.jpg",
+    "img_ready": "/images/instagram/omni-16-cover.jpg",
+    "video": "/videos/instagram/omni-16.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Tag your designated leaf friend.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "How I expect you to react to one new leaf",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d199",
+    "day": 256,
+    "date": "2027-02-17",
+    "phase": "welcome",
+    "branch": "rarest-jungle",
+    "status": "draft",
+    "title": "Anthurium crystallinum vs. clarinervium \u2014 the two everyone confuses, told apart for good",
+    "image": "/images/source/stock/anthurium-crystallinum-vs-clarinervium-body.jpg",
+    "caption": "Same silver veins, same velvet finish, two very different plants \u2014 sort them out by petiole, leaf shape, and how they hold themselves.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rarearoids",
+      "#anthurium",
+      "#velvetanthurium",
+      "#darkleafanthurium",
+      "#aroidsofinstagram",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Welcome to Leaf People \u2014 follow @leafpeople.app and we'll take you to the jungle every day.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d199.jpg"
+  },
+  {
+    "id": "d202",
+    "day": 257,
+    "date": "2027-02-18",
+    "phase": "showcase",
+    "branch": "velvet-anthurium",
+    "status": "draft",
+    "title": "The Cult of the Cup Spathe",
+    "image": "/images/source/inat/anthurium-cupulispathum.jpg",
+    "caption": "The anthuriums nobody at the party recognizes are the ones worth knowing.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#anthurium",
+      "#velvetanthurium",
+      "#darkleafanthurium",
+      "#rarearoids",
+      "#anthuriumlove",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d202.jpg"
+  },
+  {
+    "id": "omni-52",
+    "day": 258,
+    "date": "2027-02-19",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "My friends: \u201cIt\u2019s a 2-hour hike.\u201d Me:",
+    "image": "/images/instagram/omni-52-cover.jpg",
+    "img_ready": "/images/instagram/omni-52-cover.jpg",
+    "video": "/videos/instagram/omni-52.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Tag the friend who is always waiting for you.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "My friends: \u201cIt\u2019s a 2-hour hike.\u201d Me:",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d204",
+    "day": 259,
+    "date": "2027-02-20",
+    "phase": "showcase",
+    "branch": "leaf-texture",
+    "status": "draft",
+    "title": "Keeping Rhizomatous and Rex Begonias Alive",
+    "image": "/images/source/stock/begonia-rex-care-hero.jpg",
+    "caption": "The genus that rewards restraint \u2014 get the substrate and humidity right, and the rest is patience.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#leafporn",
+      "#venation",
+      "#botanicaldetail",
+      "#macrophotography",
+      "#foliagelove",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d204.jpg"
+  },
+  {
+    "id": "omni-21",
+    "day": 260,
+    "date": "2027-02-21",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "One hour in this room fixes things",
+    "image": "/images/instagram/omni-21-cover.jpg",
+    "img_ready": "/images/instagram/omni-21-cover.jpg",
+    "video": "/videos/instagram/omni-21.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Where are you sitting?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "One hour in this room fixes things",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d207",
+    "day": 261,
+    "date": "2027-02-22",
+    "phase": "showcase",
+    "branch": "leaf-texture",
+    "status": "draft",
+    "title": "Philodendron luxurians and its near-relations: chasing the dark forest blue",
+    "image": "/images/source/stock/philodendron-luxurians-body.jpg",
+    "caption": "A guide to the Choc\u00f3's most coveted velvet climber, the species it gets confused with, and how to grow it without losing the bloom.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#leafporn",
+      "#venation",
+      "#botanicaldetail",
+      "#macrophotography",
+      "#foliagelove",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d207.jpg"
+  },
+  {
+    "id": "d209",
+    "day": 262,
+    "date": "2027-02-23",
+    "phase": "showcase",
+    "branch": "rarity-value",
+    "status": "draft",
+    "title": "A Species, Not a Cultivar",
+    "image": "/images/source/stock/philodendron-lynnhannoniae-body.jpg",
+    "caption": "In a hobby drowning in tissue-cultured hybrids and fantasy names, the true-species philodendron is a quiet act of resistance.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rareplants",
+      "#variegata",
+      "#plantcollector",
+      "#aroidcollector",
+      "#unicornplant",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d209.jpg"
+  },
+  {
+    "id": "omni-22",
+    "day": 263,
+    "date": "2027-02-24",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "Sound on. Cloud forest.",
+    "image": "/images/instagram/omni-22-cover.jpg",
+    "img_ready": "/images/instagram/omni-22-cover.jpg",
+    "video": "/videos/instagram/omni-22.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Play this before your next meeting.",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Sound on. Cloud forest.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
+  },
+  {
+    "id": "d212",
+    "day": 264,
+    "date": "2027-02-25",
+    "phase": "showcase",
+    "branch": "rainforest-beauty",
+    "status": "draft",
+    "title": "A Waterfall of Fuzz",
+    "image": "/images/source/stock/hoya-linearis-body.jpg",
+    "caption": "The needle-leaved Himalayan cliff-dweller that grows like green hair \u2014 and hates exactly what most hoyas love.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#rainforest",
+      "#understory",
+      "#junglevibes",
+      "#tropicalplants",
+      "#greenery",
+      "#rareplants",
+      "#rarearoids",
+      "#aroidsofinstagram",
+      "#houseplant",
+      "#aroids"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    },
+    "img_ready": "/images/ig_ready/d212.jpg"
+  },
+  {
+    "id": "omni-23",
+    "day": 265,
+    "date": "2027-02-26",
+    "phase": "lifestyle",
+    "branch": "model-reels",
+    "status": "draft",
+    "title": "Not a dragon. Look again.",
+    "image": "/images/instagram/omni-23-cover.jpg",
+    "img_ready": "/images/instagram/omni-23-cover.jpg",
+    "video": "/videos/instagram/omni-23.mp4",
+    "reel": true,
+    "ai_generated": true,
+    "caption": "Touch it or frame it?",
+    "hashtags": [
+      "#leafpeopleapp",
+      "#aroids",
+      "#rareplants",
+      "#aroidsofinstagram",
+      "#houseplant"
+    ],
+    "cta": "Follow @leafpeople.app for the rarest plants on earth, daily.",
+    "hook": "Not a dragon. Look again.",
+    "metrics": {
+      "likes": 0,
+      "comments": 0,
+      "saves": 0,
+      "follows": 0,
+      "reach": 0
+    }
   }
 ]

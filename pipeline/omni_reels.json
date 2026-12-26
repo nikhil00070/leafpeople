@@ -50,7 +50,7 @@
  {
   "n": 5,
   "date": "2026-12-31",
-  "slug": "5-pm-vs-midnight",
+  "slug": "5-pm-vs-midnight-cut",
   "hook": "5 pm vs. midnight",
   "caption": "Happy New Year from the plant shelf.",
   "prompt": "Vertical 9:16, 8 seconds, photorealistic. An adult South Asian American woman in her late 20s with long black hair stands in a cozy apartment in a plain full-length robe, holding a brass watering can beside a tall philodendron. She turns once. As she completes the turn at second 4, she is wearing a gold sequin dress, holding the same watering can in the same pose; it is night and fireworks light the window behind her. She leans in to check the philodendron for a new leaf and smiles. Static camera. Sound: water trickle, then distant fireworks, no music, no speech. No text, no logos.",
@@ -60,10 +60,10 @@
  {
   "n": 3,
   "date": "2027-01-02",
-  "slug": "2027-vision-5-plants-reality",
-  "hook": "2027 vision: 5 plants. Reality:",
+  "slug": "2027-vision-5-plants-reality-v2",
+  "hook": "2027 plan: fewer plants. Reality:",
   "caption": "Be honest. How many are you at?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. Seconds 0 to 3: a calm, bright living room with exactly five potted tropical foliage plants, neatly spaced; an adult Korean American woman in her late 20s, short bob, striped tee, sits on the sofa. Hard cut at second 3, same camera position: the room is now packed floor to ceiling with monsteras and climbing philodendrons, and only the top of her head and her eyes show between the leaves. She blinks. Static camera. Sound: quiet room, then a rustle of leaves, no music, no speech. No text, no logos.",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic. Seconds 0 to 3: a calm, bright living room with exactly five potted plants, neatly spaced: a monstera, a heart-leaf philodendron, a dark velvet anthurium with pale veins, an alocasia with arrow-shaped leaves, and an anthurium with one red bloom. No other plants of any kind: no fig, palm, fern, banana, bird of paradise or striped leaves. An adult Korean American woman in her late 20s, short bob, striped tee, sits on the sofa. Hard cut at second 3, same camera position: the room is now packed floor to ceiling with only monsteras, climbing philodendrons and anthuriums, and only the top of her head and her eyes show between the leaves. She blinks. Static camera. Sound: quiet room, then a rustle of leaves.",
   "mood": false,
   "photos": []
  },
@@ -78,12 +78,12 @@
   "photos": []
  },
  {
-  "n": 4,
+  "n": 41,
   "date": "2027-01-07",
-  "slug": "keep-zooming-theres-always-another-plant",
-  "hook": "Keep zooming. There's always another plant.",
-  "caption": "How many times did you watch it?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. One continuous forward zoom. Start on a large green monstera leaf filling the frame, then push through one of its natural holes into a misty rainforest. Keep moving toward another monstera leaf hanging in the mist, then through its hole, and arrive at the same first leaf in the same framing and light as the opening frame, so the clip loops seamlessly. Smooth constant speed, no cuts. Sound: soft wind and forest birds, no music, no speech. No text, no logos.",
+  "slug": "seven-years-of-waiting-then-this",
+  "hook": "Seven years of waiting. Then this.",
+  "caption": "How long did yours take?",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic extreme macro time-lapse. A round cluster of closed, waxy, pale pink hoya buds shaped like tiny stars. They pop open one at a time into perfect five-pointed flowers with a glossy red center, like porcelain, until the whole ball is in bloom. One drop of nectar forms. Locked camera, dark soft background. Sound: a tiny soft pop for each flower, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  },
@@ -391,22 +391,22 @@
   "photos": []
  },
  {
-  "n": 30,
+  "n": 19,
   "date": "2027-03-13",
-  "slug": "more-holes-than-leaf",
-  "hook": "More holes than leaf",
-  "caption": "Leaf or lace?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic macro time-lapse. A monstera leaf so deeply cut that it is almost a skeleton, with thin ribbons of tissue between the veins, unrolls in bright translucent gold, shifts to cool teal, then hardens to deep green. Backlight pours through the gaps. Locked camera, dark forest background. Sound: a faint papery unrolling, no music, no speech. No text, no logos.",
+  "slug": "these-look-like-pebbles-theyre-alocasias",
+  "hook": "These look like pebbles. They're alocasias.",
+  "caption": "Have you ever dug through old soil for these?",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic macro time-lapse. A handful of small round brown alocasia corms, like pebbles, drops onto damp green moss and settles. One by one they split, push out white roots, then raise tiny arrow-shaped green leaves with pale veins. Locked low camera, soft diffused light, shallow depth of field. Sound: soft patter as they land, then quiet, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  },
  {
   "n": 31,
   "date": "2027-03-16",
-  "slug": "some-people-hang-art-i-grow-it",
+  "slug": "some-people-hang-art-i-grow-it-v2",
   "hook": "Some people hang art. I grow it.",
   "caption": "Trellis or moss pole?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. An adult Pacific Islander American woman in her late 20s, hair up, paint-marked tee, seen from behind, stands close to a white living-room wall, then steps back. The camera pulls back with her to show a variegated monstera that has climbed a wooden trellis to the ceiling, its leaves getting bigger toward the top. She puts her hands on her hips. Sound: footsteps on wood, a quiet satisfied breath, no music, no speech. No text, no logos.",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic. An adult Pacific Islander American woman in her late 20s, hair up, paint-marked tee tucked into full-length blue jeans, seen from behind, stands close to a white living-room wall, then steps back. The camera pulls back with her to show a variegated monstera that has climbed a wooden trellis to the ceiling, its leaves getting bigger toward the top. She puts her hands on her hips. Sound: footsteps on wood, a quiet satisfied breath, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  },
@@ -463,22 +463,22 @@
   ]
  },
  {
-  "n": 38,
+  "n": 47,
   "date": "2027-03-28",
-  "slug": "yes-it-grew-like-this",
-  "hook": "Yes, it grew like this",
-  "caption": "Too much, or not enough?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic studio footage. A bird's nest anthurium with long, broad leaves splashed in hot pink and near-black burgundy turns slowly on a round stand. Soft even light, plain warm gray background, so the color looks natural and not edited. One full slow rotation. Sound: a faint turntable hum, no music, no speech. No text, no logos.",
+  "slug": "14-99-at-the-hardware-store",
+  "hook": "$14.99. At the hardware store.",
+  "caption": "What's your best find?",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic with heist-film lighting. In a hardware store garden aisle, an adult Korean American woman in her late 20s, long hair, trench coat, scans a wall of plain green monsteras. Her eyes stop. A quick push-in on one with bright white variegated leaves. She looks left, looks right, hugs the pot and speed-walks to a checkout counter with a plain wallet in her hand. Unbranded store, blank signs. Sound: buzzing lights, quick footsteps, a scanner beep, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  },
  {
-  "n": 39,
+  "n": 48,
   "date": "2027-03-31",
-  "slug": "a-moment-of-silence-for-the-alocasia",
-  "hook": "A moment of silence for the alocasia",
-  "caption": "Say a few words below.",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic deadpan comedy. On a kitchen counter, three small potted plants wearing tiny black ribbons stand in a row beside a matchbox-sized box lined with moss. An adult brunette white American woman in her late 20s, black turtleneck, solemnly lowers one dry brown alocasia leaf into the box and bows her head. One of the plants droops slightly. Static camera, soft gray window light. Sound: a quiet room, one small sniff, no music, no speech. No text, no logos.",
+  "slug": "torn-scarred-still-my-favorite",
+  "hook": "Torn. Scarred. Still my favorite.",
+  "caption": "Show us your ugliest favorite.",
+  "prompt": "Vertical 9:16, 8 seconds, photorealistic. A slow pan across a very old monstera in golden late-afternoon light: long tears, brown edges, scars, a leaf mended with a strip of clear tape. An adult hand with medium brown skin comes into frame and rests gently on the most damaged leaf. Shallow depth of field, dust in the light. Sound: a quiet room, distant street noise, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  },
@@ -581,66 +581,6 @@
   "hook": "Watch it breathe",
   "caption": "Oddly satisfying, or just me?",
   "prompt": "Vertical 9:16, 8 seconds, photorealistic. A small philodendron growing from a round green moss ball tied with string is lowered into a clear glass bowl of water. Streams of fine bubbles rise from the moss. At second 6 it lifts out, dripping. Side view through the glass, slow motion, bright clean light. Sound, close and detailed: fizzing bubbles, then heavy drips, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 41,
-  "date": "2027-04-27",
-  "slug": "seven-years-of-waiting-then-this",
-  "hook": "Seven years of waiting. Then this.",
-  "caption": "How long did yours take?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic extreme macro time-lapse. A round cluster of closed, waxy, pale pink hoya buds shaped like tiny stars. They pop open one at a time into perfect five-pointed flowers with a glossy red center, like porcelain, until the whole ball is in bloom. One drop of nectar forms. Locked camera, dark soft background. Sound: a tiny soft pop for each flower, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 19,
-  "date": "2027-04-30",
-  "slug": "these-look-like-pebbles-theyre-alocasias",
-  "hook": "These look like pebbles. They're alocasias.",
-  "caption": "Have you ever dug through old soil for these?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic macro time-lapse. A handful of small round brown alocasia corms, like pebbles, drops onto damp green moss and settles. One by one they split, push out white roots, then raise tiny arrow-shaped green leaves with pale veins. Locked low camera, soft diffused light, shallow depth of field. Sound: soft patter as they land, then quiet, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 47,
-  "date": "2027-05-02",
-  "slug": "14-99-at-the-hardware-store",
-  "hook": "$14.99. At the hardware store.",
-  "caption": "What's your best find?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic with heist-film lighting. In a hardware store garden aisle, an adult Korean American woman in her late 20s, long hair, trench coat, scans a wall of plain green monsteras. Her eyes stop. A quick push-in on one with bright white variegated leaves. She looks left, looks right, hugs the pot and speed-walks to a checkout counter with a plain wallet in her hand. Unbranded store, blank signs. Sound: buzzing lights, quick footsteps, a scanner beep, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 48,
-  "date": "2027-05-05",
-  "slug": "torn-scarred-still-my-favorite",
-  "hook": "Torn. Scarred. Still my favorite.",
-  "caption": "Show us your ugliest favorite.",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. A slow pan across a very old monstera in golden late-afternoon light: long tears, brown edges, scars, a leaf mended with a strip of clear tape. An adult hand with medium brown skin comes into frame and rests gently on the most damaged leaf. Shallow depth of field, dust in the light. Sound: a quiet room, distant street noise, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 49,
-  "date": "2027-05-07",
-  "slug": "this-plant-has-been-to-more-weddings-tha",
-  "hook": "This plant has been to more weddings than you",
-  "caption": "Who gave you your oldest plant?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. Locked camera on one windowsill with one trailing hoya. Decades pass in smooth dissolves: 1970s curtains and a radio, 1980s wallpaper and a corded phone, a 2000s computer, then a modern bright room. The hoya grows longer each time. Different adult hands from one Latina American family water it, and in the last scene a grandmother's hand and her adult granddaughter's hand water it together. Warm light throughout. Sound: a radio crackle fading into a quiet room, no music, no speech. No text, no logos.",
-  "mood": false,
-  "photos": []
- },
- {
-  "n": 50,
-  "date": "2027-05-10",
-  "slug": "i-didnt-buy-a-sofa-i-bought-a-monstera",
-  "hook": "I didn't buy a sofa. I bought a monstera.",
-  "caption": "Monstera or sofa?",
-  "prompt": "Vertical 9:16, 8 seconds, photorealistic. Two adult movers carry something huge, covered by a white sheet, into an empty, sunny apartment. They set it down and pull off the sheet: a monstera that touches the ceiling. Cut at second 5: the movers are gone and an adult blonde white American woman in her late 20s, wavy bob, jeans and white tee, sits on the bare floor under its leaves, drinking coffee, content. Static wide camera. Sound: shuffling feet, the sheet sliding, a quiet sip, no music, no speech. No text, no logos.",
   "mood": false,
   "photos": []
  }

@@ -4,6 +4,9 @@
     python3 pipeline/queue_omni_reels.py            # add finished clips to the queue on this Mac
     python3 pipeline/queue_omni_reels.py --push     # same, then publish the queue to the website
 
+Add --until 2027-01-31 to queue only the reels up to that date. Every push stores a full copy of the
+site on Vercel's free 10 GB, so queue about a month at a time.
+
 Each clip gets the house headline, a cover and the AI label, and takes its planned date from
 omni_reels.json. The photo that held that date moves to the end of the queue; nothing is dropped.
 Posted, past and today's posts are never touched. Safe to run again as more clips are finished.
@@ -64,6 +67,7 @@ def finish(clip, lines, video, cover):
 
 def main(argv):
     push = "--push" in argv
+    until = argv[argv.index("--until") + 1] if "--until" in argv else "9999"
     if push:                                    # start from the live queue: the bot marks posts as posted there
         git("pull", "--rebase", "--autostash", "origin", "main")
     posts = json.loads(POSTS.read_text(encoding="utf-8"))
@@ -76,7 +80,7 @@ def main(argv):
         clip = CLIPS / f"{r['n']:02d}-{r['slug']}.mp4"
         pid = f"omni-{r['n']:02d}"
         old = by_id.get(pid)
-        if not clip.exists() or (old and old["status"] == "posted"):
+        if r["date"] > until or not clip.exists() or (old and old["status"] == "posted"):
             continue
         rel_v, rel_c = f"videos/instagram/{pid}.mp4", f"images/instagram/{pid}-cover.jpg"
         video, cover = ROOT / rel_v, ROOT / rel_c
