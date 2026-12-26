@@ -6795,7 +6795,7 @@
     "date": "2026-12-26",
     "phase": "concept",
     "branch": "app-learn",
-    "status": "draft",
+    "status": "posted",
     "title": "The Four Substrate Recipes I Keep Coming Back To",
     "image": "/images/source/stock/substrate-recipes-i-keep-coming-back-to-hero.jpg",
     "caption": "A decade of mixing mediums in a spare-bedroom jungle, distilled to four blends that actually pull their weight.\n\nThe complete how-to \u2014 link in bio.",
@@ -6815,7 +6815,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d177.jpg"
+    "img_ready": "/images/ig_ready/d177.jpg",
+    "posted_at": "2026-12-26",
+    "ig_media_id": "17982200376161395"
   },
   {
     "id": "omni-01",
