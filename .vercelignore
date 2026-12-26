@@ -20,3 +20,7 @@ Plant ID                    # Internal plant-ID working material (70MB) — not 
 pipeline                    # Python/JS article+image generators — build tooling, not served
 _reel_masters               # Raw reel masters (also gitignored)
 Facebook Devloper Options
+
+# secrets — never upload (Vercel CLI uses .vercelignore INSTEAD of .gitignore)
+.env
+.env.*
