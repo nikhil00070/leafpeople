@@ -6825,7 +6825,7 @@
     "date": "2026-12-27",
     "phase": "lifestyle",
     "branch": "model-reels",
-    "status": "draft",
+    "status": "posted",
     "title": "Leaving in 2026: soggy soil",
     "image": "/images/instagram/omni-01-cover.jpg",
     "img_ready": "/images/instagram/omni-01-cover.jpg",
@@ -6848,7 +6848,9 @@
       "saves": 0,
       "follows": 0,
       "reach": 0
-    }
+    },
+    "posted_at": "2026-12-27",
+    "ig_media_id": "18366982021223918"
   },
   {
     "id": "d179",
