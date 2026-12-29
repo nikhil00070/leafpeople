@@ -6886,7 +6886,7 @@
     "date": "2026-12-29",
     "phase": "lifestyle",
     "branch": "model-reels",
-    "status": "draft",
+    "status": "posted",
     "title": "My 2027 prediction: velvet wins",
     "image": "/images/instagram/omni-02-cover.jpg",
     "img_ready": "/images/instagram/omni-02-cover.jpg",
@@ -6909,7 +6909,9 @@
       "saves": 0,
       "follows": 0,
       "reach": 0
-    }
+    },
+    "posted_at": "2026-12-29",
+    "ig_media_id": "18112324433366242"
   },
   {
     "id": "d181",
