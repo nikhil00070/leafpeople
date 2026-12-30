@@ -6919,7 +6919,7 @@
     "date": "2026-12-30",
     "phase": "convert",
     "branch": "article-fieldguide",
-    "status": "draft",
+    "status": "posted",
     "title": "Vriesea \u2014 the Bromeliad an Aroid Collector Should Learn First",
     "image": "/images/source/stock/vriesea-for-aroid-people-hero.jpg",
     "caption": "Architectural tank bromeliads that thrive on neglect, drink from their own cups, and earn their place beside the velvet philodendrons.\n\nThe complete how-to \u2014 link in bio.",
@@ -6939,7 +6939,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d181.jpg"
+    "img_ready": "/images/ig_ready/d181.jpg",
+    "posted_at": "2026-12-30",
+    "ig_media_id": "18129320071906754"
   },
   {
     "id": "omni-05",
