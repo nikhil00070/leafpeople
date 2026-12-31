@@ -6949,7 +6949,7 @@
     "date": "2026-12-31",
     "phase": "lifestyle",
     "branch": "model-reels",
-    "status": "draft",
+    "status": "posted",
     "title": "5 pm vs. midnight",
     "image": "/images/instagram/omni-05-cover.jpg",
     "img_ready": "/images/instagram/omni-05-cover.jpg",
@@ -6972,7 +6972,9 @@
       "saves": 0,
       "follows": 0,
       "reach": 0
-    }
+    },
+    "posted_at": "2026-12-31",
+    "ig_media_id": "18140155858675102"
   },
   {
     "id": "d183",
