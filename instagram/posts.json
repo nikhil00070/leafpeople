@@ -6982,7 +6982,7 @@
     "date": "2027-01-01",
     "phase": "showcase",
     "branch": "rainforest-beauty",
-    "status": "draft",
+    "status": "posted",
     "title": "The Aglaonema color forms worth collecting",
     "image": "/images/source/stock/aglaonema-collector-cultivars-body.jpg",
     "caption": "Pink, red, silver, and the camouflage-leafed Pictum complex \u2014 where the genus gets interesting.\n\nFull field guide on Leaf People \u2014 link in bio. \ud83c\udf3f",
@@ -7007,7 +7007,9 @@
       "follows": 0,
       "reach": 0
     },
-    "img_ready": "/images/ig_ready/d183.jpg"
+    "img_ready": "/images/ig_ready/d183.jpg",
+    "posted_at": "2027-01-01",
+    "ig_media_id": "18158882875547270"
   },
   {
     "id": "omni-03",
